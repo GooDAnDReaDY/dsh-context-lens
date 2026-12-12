@@ -120,6 +120,7 @@ Configured via the DSH Settings page (`plugins.row.config` / `plugins.item`):
 | `compressionMode` | `string` | `'balanced'` | Log compression aggressiveness (`raw`, `balanced`, `aggressive`) |
 | `astSkeletonMaxDepth` | `number` | `3` | Max depth for AST skeleton generation |
 | `autoCompressThreshold` | `number` | `4000` | Character threshold for auto-compressing test/build logs when invoking `context_lens_log` with `auto: true` (0 to disable) |
+| `autoCompressMinLines` | `number` | `101` | Line threshold for auto-compressing test/build logs (0 disables only the line rule; `autoCompressThreshold` still applies) |
 
 ---
 

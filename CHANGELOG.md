@@ -1,5 +1,5 @@
 # Changelog
-
+\n## 0.1.38\n\n### Fixed\n- `autoCompressThreshold` no longer silently OR-s with a hardcoded 101-line rule. The line rule is now the explicit, editable setting `autoCompressMinLines` (default 101, `0` disables only the line rule), wired into the tool, the settings card (en/zh), the README table and a contract test (#146).\n
 ## 0.1.37
 
 ### Fixed

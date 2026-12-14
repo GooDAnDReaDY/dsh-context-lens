@@ -1,4 +1,13 @@
+## 0.1.40 (2026-12-14)
+
+- Fix (compat): peer-диапазоны `dsh-settings` и `dsh-tools` получили явный arm `>=0.3.0-alpha.1 <0.4.0-0`; `settings-contract` теперь проверяет `0.3.0-rc.1` на default semver. `engines.dsh` уже покрывал 0.3.
+- Fix: fallback-ветка `Config(ctx.fiber.config)` больше не глотает ошибку — пишет debug в logger перед возвратом plain config.
+
 # Changelog
+## 0.1.39 (2026-12-12)
+
+- Fix:  теперь покрывает предрелизы 0.3 явно (`>=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0`). Прежний диапазон не включал `0.3.0-rc.1` по правилам semver для prerelease, из-за чего загрузчик dsh 0.3.0-rc.1 отсекал бандл.
+
 \n## 0.1.38\n\n### Fixed\n- `autoCompressThreshold` no longer silently OR-s with a hardcoded 101-line rule. The line rule is now the explicit, editable setting `autoCompressMinLines` (default 101, `0` disables only the line rule), wired into the tool, the settings card (en/zh), the README table and a contract test (#146).\n
 ## 0.1.37
 

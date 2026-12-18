@@ -1,3 +1,7 @@
+## 0.1.41 (2026-12-18)
+
+- Fix (GitHub #5): `skeletonize` keys signatures by enclosing type scope (class/interface/struct/enum/trait/impl), so same-named methods in different classes are both kept; imports remain globally deduplicated and repeated same-scope signatures still collapse.
+
 ## 0.1.40 (2026-12-14)
 
 - Fix (compat): peer-диапазоны `dsh-settings` и `dsh-tools` получили явный arm `>=0.3.0-alpha.1 <0.4.0-0`; `settings-contract` теперь проверяет `0.3.0-rc.1` на default semver. `engines.dsh` уже покрывал 0.3.

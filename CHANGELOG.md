@@ -1,3 +1,9 @@
+## [0.1.42] - 2026-12-24
+
+### Added
+- Vendored internal dsh-plugin-kit 0.2.0 into lib/kit/ (no runtime package dependency).
+- Standard files and scripts/dsh-plugin-check.mjs; npm run check:self.
+
 ## 0.1.41 (2026-12-18)
 
 - Fix (GitHub #5): `skeletonize` keys signatures by enclosing type scope (class/interface/struct/enum/trait/impl), so same-named methods in different classes are both kept; imports remain globally deduplicated and repeated same-scope signatures still collapse.
